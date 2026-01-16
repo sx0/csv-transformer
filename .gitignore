@@ -16,6 +16,9 @@
 # next.js
 /.next/
 /out/
+node_modules/
+open-next.config.ts
+wrangler.jsonc
 
 # production
 /build
